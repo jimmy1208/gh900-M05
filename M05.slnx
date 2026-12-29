@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TextUtilsLib.Tests/TextUtilsLib.Tests.csproj" />
+  <Project Path="TextUtilsLib/TextUtilsLib.csproj" />
+</Solution>
